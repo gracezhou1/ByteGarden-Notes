@@ -1,0 +1,16 @@
+# env
+.venv/
+.trailmix/
+.env
+# caches
+__pycache__/
+*.pyc
+# build
+dist/
+*.egg-info/
+build/
+# editors
+.DS_Store
+.vscode/
+.idea/
+notes/
