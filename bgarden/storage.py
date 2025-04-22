@@ -25,7 +25,7 @@ def save_note(title: str, body: str, tags: Optional[List[str]] = None) -> Path:
     ts = int(time.time())
     fname = f"{ts}-{slug}.md"
     path = NOTES_DIR / fname
-    header = [f"# {title}", "", f"tags: {','.join(tags or [])}", ""]
+    header = [f"# {title}", "", f"tags: {','.join(tags or [])}", f"slug: {slug}", ""]
     path.write_text("\n".join(header + [body]) , encoding="utf-8")
     return path
 
@@ -54,4 +54,3 @@ def list_notes(tag: Optional[str] = None) -> List[Dict[str, str]]:
                 continue
         items.append(meta)
     return items
-
