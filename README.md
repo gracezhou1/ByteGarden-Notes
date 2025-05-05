@@ -11,5 +11,9 @@ A tiny, solo-friendly note garden. Keep short notes as plain text files, and use
 - Add a note: `python bgarden/bg.py add "Title" --tags t1,t2`
 - List notes: `python bgarden/bg.py list --tag t1`
 
-This repo grows iteratively like a personal project; expect small, focused commits.
+## Notes Format
+- File name: `<epoch>-<slug>.md`
+- First line: `# Title`
+- Optional headers within first lines: `tags: a,b` and `slug: <slug>`
 
+This repo grows iteratively like a personal project; expect small, focused commits.
