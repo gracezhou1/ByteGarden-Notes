@@ -1,5 +1,6 @@
 import argparse
 from . import storage
+from . import index
 
 
 def cmd_add(args: argparse.Namespace) -> None:
@@ -26,6 +27,9 @@ def build_parser() -> argparse.ArgumentParser:
     l = sub.add_parser("list", help="list notes")
     l.add_argument("--tag", help="filter by tag")
     l.set_defaults(func=cmd_list)
+
+    i = sub.add_parser("index", help="export index.md")
+    i.set_defaults(func=lambda _: print(index.build_index_md(storage.ROOT / "index.md")))
 
     return p
 
